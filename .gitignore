@@ -16,3 +16,10 @@ Thumbs.db
 
 # Local build/debug files
 _debug_report.tex
+
+# Legacy application/report artifacts (keep local, do not publish)
+Final_Statistical_Report*.md
+Final_Statistical_Report*.pdf
+Mert_Voysal_TU_Dortmund_Statistical_Report*.pdf
+Application_Report_Master_Data_Science_*.pdf
+_toc_check.pdf
